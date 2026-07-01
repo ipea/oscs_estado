@@ -1,0 +1,44 @@
+# Dados brutos, intermediários e restritos
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.rds
+*.RData
+*.rda
+*.sav
+*.dta
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+
+# Diretórios de dados
+data/
+dados/
+
+# Resultados locais
+outputs/*
+!outputs/exemplos_sinteticos/
+!outputs/exemplos_sinteticos/.gitkeep
+
+# Credenciais e configurações locais
+.env
+.env.*
+.Renviron
+*.pem
+*.key
+credentials*
+secrets*
+
+# R
+.Rhistory
+.Rapp.history
+.Rproj.user/
+*.Rproj
+
+# macOS e VS Code
+.DS_Store
+.vscode/
