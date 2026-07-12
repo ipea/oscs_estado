@@ -1,7 +1,3 @@
-# ipea-oscs
-
-Repositório de código, documentação e rotinas analíticas do projeto **Conexões entre as Organizações da Sociedade Civil e o Estado**, desenvolvido no âmbito do Instituto de Pesquisa Econômica Aplicada — Ipea.
-
 ## Sobre o projeto
 
 O projeto investiga as conexões entre as Organizações da Sociedade Civil — OSCs — e o Estado brasileiro a partir da integração de grandes bases de dados administrativos e da aplicação de métodos de análise de redes sociais, estatística, econometria e ciência de dados.
@@ -68,6 +64,25 @@ As análises devem considerar:
 - participação em diretórios partidários;
 - variação temporal;
 - medidas de centralidade, densidade, componentes, comunidades e intermediação.
+
+## 🛠️ Objetivos do Pacote `rdesnet`
+
+O pacote foi desenhado para facilitar as seguintes rotinas de Ciência de Dados:
+
+* **Integração de Grandes Bases:** Cruzamento de identificadores (CNPJs e CPFs) para mapear vínculos formais.
+* **Mapeamento de Copresença:** Identificação de fluxos bidirecionais (OSCs → Organizações Públicas | Organizações Públicas → OSCs).
+* **Análise de Redes (SNA):** Cálculo de métricas de rede (densidade, centralidade, etc.) para identificar onde a interação socioestatal é mais forte.
+* **Análise Longitudinal:** Avaliação das conexões ao longo do tempo (ex: variações entre diferentes governos).
+* 
+**Apoio à Plataforma:** Geração de insumos e bases integradas que dialoguem com o **Mapa das Organizações da Sociedade Civil** coordenado pelo IPEA.
+
+## 📊 Fontes de Dados
+O `rdesnet` atua diretamente na prospecção e integração das seguintes bases de dados:
+
+**Mapa das OSCs (IPEA):** Base unificada com ~950 mil organizações (CNPJs da Receita Federal), geolocalizadas e categorizadas por certificações e finalidades de atuação.
+**RAIS (Relação Anual de Informações Sociais):** Para rastreamento de vínculos de trabalho no país.
+**SIAPE:** Sistema de gestão de pessoas da administração pública federal.
+**TSE (Tribunal Superior Eleitoral):** Registros de filiados e diretórios partidários.
 
 ## Bases de dados
 
@@ -165,6 +180,23 @@ A depender da pergunta de pesquisa, poderão ser empregados:
 - análise de comunidades;
 - medidas de centralidade e brokerage;
 - análise espacial e georreferenciada.
+
+## ⚠️ Diretrizes de Infraestrutura e Segurança
+
+**REGRA DE OURO: Jamais faça o download dos microdados para a sua máquina local.**
+
+O manuseio dos dados obedece a um fluxo rigoroso de segurança:
+
+1. As conexões devem ser feitas diretamente ao **servidor estatístico** do IPEA (via SQL/DBC).
+2. O pacote envia a consulta, processa os dados no servidor e retorna apenas os resultados agregados/tabulações para o ambiente de visualização.
+3. **Suporte de TI:** Problemas de permissão, acesso ou infraestrutura devem ser reportados via [atendimento.ipea.gov.br](http://atendimento.ipea.gov.br).
+
+## 🏢 Fluxo de Trabalho e Comunicação
+* **Gestão de Tarefas:** Todo o acompanhamento do projeto é feito via **Jira**.
+* **Armazenamento de Arquivos:** Utilizar exclusivamente o **OneDrive** institucional.
+* **Comunicação:** As comunicações oficiais e trocas de e-mail devem ocorrer via e-mail institucional do IPEA. Reuniões de alinhamento ocorrem no **Microsoft Teams** e o contato ágil via WhatsApp.
+* 
+**Documentação:** É fundamental documentar todos os dicionários de variáveis das diferentes bases de dados geradas.
 
 ## Produtos esperados
 
