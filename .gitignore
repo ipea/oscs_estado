@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Credenciais e segredos (NUNCA commitar)
+.env
+*.env
+secrets/
+
+# Documentação interna com dados sensíveis (IPs, servidores, padrões de credencial)
+docs/*.pdf
+
+# Dados e saídas (gerados, volumosos ou sensíveis)
+outputs/
+*.csv
+*.parquet
+*.feather
+*.graphml
+*.gexf
+*.xlsx
+*.db
+*.sqlite
+
+# Notebooks: manter versão limpa (sem outputs) no repositório
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
