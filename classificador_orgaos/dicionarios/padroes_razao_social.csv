@@ -1,0 +1,12 @@
+padrao,funcao_mog,prioridade,revisor,data
+"unidade basica de saude",saude,1,PREENCHER,2026-07-28
+"fundo municipal de saude",saude,2,PREENCHER,2026-07-28
+"(hospital|pronto socorro|upa|policlinica|maternidade)",saude,3,PREENCHER,2026-07-28
+"secretaria( [a-z]+){0,3} de saude",saude,4,PREENCHER,2026-07-28
+"(escola|creche|centro de educacao infantil|cmei)",educacao,5,PREENCHER,2026-07-28
+"secretaria( [a-z]+){0,3} de educacao",educacao,6,PREENCHER,2026-07-28
+"fundo municipal de educacao",educacao,7,PREENCHER,2026-07-28
+"(cras|creas|centro de referencia de assistencia social)",assistencia_social,8,PREENCHER,2026-07-28
+"fundo municipal de assistencia social",assistencia_social,9,PREENCHER,2026-07-28
+"secretaria( [a-z]+){0,3} de assistencia social",assistencia_social,10,PREENCHER,2026-07-28
+"guarda (municipal|civil)",seguranca_publica,11,PREENCHER,2026-07-28

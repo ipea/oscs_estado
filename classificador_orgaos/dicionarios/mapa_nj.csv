@@ -1,0 +1,33 @@
+natureza_juridica,esfera,denominacao,fonte,revisor,data
+1015,federal,Orgao Publico do Poder Executivo Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1023,estadual,Orgao Publico do Poder Executivo Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1031,municipal,Orgao Publico do Poder Executivo Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1040,federal,Orgao Publico do Poder Legislativo Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1058,estadual,Orgao Publico do Poder Legislativo Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1066,municipal,Orgao Publico do Poder Legislativo Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1074,federal,Orgao Publico do Poder Judiciario Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1082,estadual,Orgao Publico do Poder Judiciario Estadual,Concla/IBGE 2021,PREENCHER,2026-07-28
+1104,federal,Autarquia Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1112,estadual,Autarquia Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1120,municipal,Autarquia Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1139,federal,Fundacao Publica de Direito Publico Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1147,estadual,Fundacao Publica de Direito Publico Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1155,municipal,Fundacao Publica de Direito Publico Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1163,federal,Orgao Publico Autonomo Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1171,estadual,Orgao Publico Autonomo Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1180,municipal,Orgao Publico Autonomo Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1198,outra,Comissao Polinacional,Concla/IBGE 2021 -- DECIDIR,PREENCHER,2026-07-28
+1210,outra,Consorcio Publico de Direito Publico (Associacao Publica),Concla/IBGE 2021 -- DECIDIR,PREENCHER,2026-07-28
+1228,outra,Consorcio Publico de Direito Privado,Concla/IBGE 2021 -- DECIDIR,PREENCHER,2026-07-28
+1236,estadual,Estado ou Distrito Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1244,municipal,Municipio,Concla/IBGE 2021,PREENCHER,2026-07-28
+1252,federal,Fundacao Publica de Direito Privado Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1260,estadual,Fundacao Publica de Direito Privado Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1279,municipal,Fundacao Publica de Direito Privado Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1287,federal,Fundo Publico da Administracao Indireta Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1295,estadual,Fundo Publico da Administracao Indireta Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1309,municipal,Fundo Publico da Administracao Indireta Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1317,federal,Fundo Publico da Administracao Direta Federal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1325,estadual,Fundo Publico da Administracao Direta Estadual ou do DF,Concla/IBGE 2021,PREENCHER,2026-07-28
+1333,municipal,Fundo Publico da Administracao Direta Municipal,Concla/IBGE 2021,PREENCHER,2026-07-28
+1341,federal,Uniao,Concla/IBGE 2021,PREENCHER,2026-07-28

@@ -1,0 +1,12 @@
+cbo_familia;descricao;funcao_mog;tipo;revisor;data
+2251;medicos clinicos;saude;marcadora;PREENCHER;2026-07-28
+2235;enfermeiros;saude;marcadora;PREENCHER;2026-07-28
+3222;tecnicos de enfermagem;saude;marcadora;PREENCHER;2026-07-28
+2312;professores de nivel superior no ensino fundamental;educacao;marcadora;PREENCHER;2026-07-28
+2394;professores leigos e de nivel medio no ensino fundamental;educacao;marcadora;PREENCHER;2026-07-28
+2516;assistentes sociais;assistencia_social;marcadora;PREENCHER;2026-07-28
+5143;guardas municipais;seguranca_publica;marcadora;PREENCHER;2026-07-28
+4110;escriturarios em geral;;transversal;PREENCHER;2026-07-28
+5211;vigilantes e guardas de seguranca;;transversal;PREENCHER;2026-07-28
+7823;motoristas de veiculos de cargas em geral;;transversal;PREENCHER;2026-07-28
+5134;auxiliares de servicos de alimentacao;;transversal;PREENCHER;2026-07-28

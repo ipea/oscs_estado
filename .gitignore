@@ -1,0 +1,6 @@
+# saidas de execucao: sao produto, nao fonte
+entregas/
+*.parquet
+.Rhistory
+.RData
+.Rproj.user/
