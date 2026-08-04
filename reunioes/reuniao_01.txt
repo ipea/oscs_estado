@@ -1,0 +1,148 @@
+Felix Garcia Lopez Júnior
+0 minutes 6 seconds0:06
+Felix Garcia Lopez Júnior 0 minutes 6 seconds
+Isso, vocês saem ainda, ele bloqueia.
+Felix Garcia Lopez Júnior 0 minutes 14 seconds
+Então, é.
+Felix Garcia Lopez Júnior 0 minutes 18 seconds
+Bruno é uma pessoa que tem muita experiência e inclusive já fez parte no passado, ele gerou um código em Python, que fez a parte de uma análise que eu estou fazendo agora, que é a presença de pessoas em executivo municipal e OSC simultaneamente ou.
+Felix Garcia Lopez Júnior 0 minutes 36 seconds
+diacronicamente no nessas dois Campos né ele fez isso fazendo pegando lá o CPF como chave única esse código inclusive pode ajudar a gente a fazer algumas análises aqui para frente mas é Bruno então tem experiência também com o processo de consulta aos Bancos de Dados
+Felix Garcia Lopez Júnior 0 minutes 53 seconds
+Qual é a melhor forma de estruturar informação, de não, enfim, exaurir os recursos de processamento, se for o caso, se a gente tiver muita coisa a processar, então ele vai poder esclarecer esse aspecto. Está aqui um pouco para isso também.
+Felix Garcia Lopez Júnior 1 minute 10 seconds
+A gente é então, como eu estava mencionando, o microdado da Raiz das pessoas, mas também das Organizações vão ser muito importante nas Organizações a gente não tem ainda disponibilizados, talvez.
+Felix Garcia Lopez Júnior 1 minute 25 seconds
+Isso vai ser uma atividade que a gente vai ter que criar. Eu mencionei isso na no chat lá, que é tentar estruturar as áreas de políticas públicas com as informações que a gente tem disponível. Então pensa, como é que a gente identifica o que é a área de assistência social para saber se a presença?
+Felix Garcia Lopez Júnior 1 minute 41 seconds
+A presença de ONGs na área de assistência social é mais intensa que na área, por exemplo, ambiental. A gente tem que ter uma forma de classificar. Então, ou a gente utiliza, estou pensando alto aqui, razões sociais, por exemplo, a razão social descreve os órgãos.
+Felix Garcia Lopez Júnior 1 minute 56 seconds
+E a CNAE que diz qual é a atividade econômica, não é da organização. Isso tudo está no banco de Dados, então eu imagino que a gente vai ter que.
+Felix Garcia Lopez Júnior 2 minutes 6 seconds
+encaminhar eu acho que Vitor pode ficar um pouco ao longo desse
+Bruno Portes Costa de Castro
+55 minutes 43 seconds55:43
+Bruno Portes Costa de Castro 55 minutes 43 seconds
+Então, se eu não me engano,
+Felix Garcia Lopez Júnior
+55 minutes 46 seconds55:46
+Felix Garcia Lopez Júnior 55 minutes 46 seconds
+Ações entre bancos.
+F
+Fernando Gutz Baptista Leite Ye
+55 minutes 47 seconds55:47
+Fernando Gutz Baptista Leite Ye 55 minutes 47 seconds
+O.
+Vitor Guerra Rolla
+55 minutes 47 seconds55:47
+Vitor Guerra Rolla 55 minutes 47 seconds
+Bancos entre diferentes servidores.
+Bruno Portes Costa de Castro
+55 minutes 48 seconds55:48
+Bruno Portes Costa de Castro 55 minutes 48 seconds
+Yeah.
+Felix Garcia Lopez Júnior
+55 minutes 49 seconds55:49
+Felix Garcia Lopez Júnior 55 minutes 49 seconds
+servidores, né?
+F
+Fernando Gutz Baptista Leite Ye
+55 minutes 49 seconds55:49
+Fernando Gutz Baptista Leite Ye 55 minutes 49 seconds
+Entre diferentes servidores. Então, nesse caso, se eu tiver um dado que está num servidor e outro dado está no servidor, como é que como é que eu faço? Eu faço uma cópia temporária, eu faço uma tabela temporária. Como é que a gente faz para fazer esse cruzamento?
+Bruno Portes Costa de Castro
+55 minutes 50 seconds55:50
+Bruno Portes Costa de Castro 55 minutes 50 seconds
+Please.
+Felix Garcia Lopez Júnior
+55 minutes 51 seconds55:51
+Felix Garcia Lopez Júnior 55 minutes 51 seconds
+O.
+Bruno Portes Costa de Castro
+56 minutes 6 seconds56:06
+Bruno Portes Costa de Castro 56 minutes 6 seconds
+o único dado que cairia nessa situação é o do Mapa vai ser né então eu já exportei essa tabela para dentro do nosso banco aquele esquema
+Felix Garcia Lopez Júnior
+56 minutes 14 seconds56:14
+Felix Garcia Lopez Júnior 56 minutes 14 seconds
+Yeah.
+F
+Fernando Gutz Baptista Leite Ye
+56 minutes 16 seconds56:16
+Fernando Gutz Baptista Leite Ye 56 minutes 16 seconds
+Ah, entendi.
+Bruno Portes Costa de Castro
+56 minutes 17 seconds56:17
+Bruno Portes Costa de Castro 56 minutes 17 seconds
+Caso precise de algum dado adicional lá do mapa, aí eu consigo também ir exportando, porque não dá para fazer essa conexão entre.
+F
+Fernando Gutz Baptista Leite Ye
+56 minutes 22 seconds56:22
+Fernando Gutz Baptista Leite Ye 56 minutes 22 seconds
+Tá.
+Felix Garcia Lopez Júnior
+56 minutes 22 seconds56:22
+Felix Garcia Lopez Júnior 56 minutes 22 seconds
+Yeah.
+F
+Fernando Gutz Baptista Leite Ye
+56 minutes 25 seconds56:25
+Fernando Gutz Baptista Leite Ye 56 minutes 25 seconds
+Entre servidores extintos, né?
+Bruno Portes Costa de Castro
+56 minutes 27 seconds56:27
+Bruno Portes Costa de Castro 56 minutes 27 seconds
+É, o que você poderia fazer seria no Python, no R, abre uma conexão com o Roberto 2019 e aí puxa o dado, aí abre uma outra conexão com o PSQL 12 lá e aí junta, aí depois junta os dados.
+F
+Fernando Gutz Baptista Leite Ye
+56 minutes 38 seconds56:38
+Fernando Gutz Baptista Leite Ye 56 minutes 38 seconds
+Mm.
+Fernando Gutz Baptista Leite Ye 56 minutes 39 seconds
+Hello.
+Fernando Gutz Baptista Leite Ye 56 minutes 44 seconds
+E mais temporariamente, porque eu não posso ficar com esse dado na máquina.
+Bruno Portes Costa de Castro
+56 minutes 48 seconds56:48
+Bruno Portes Costa de Castro 56 minutes 48 seconds
+Please.
+F
+Fernando Gutz Baptista Leite Ye
+56 minutes 49 seconds56:49
+Fernando Gutz Baptista Leite Ye 56 minutes 49 seconds
+That. No, era só isso mesmo.
+Bruno Portes Costa de Castro
+56 minutes 53 seconds56:53
+Bruno Portes Costa de Castro 56 minutes 53 seconds
+O.
+Felix Garcia Lopez Júnior
+56 minutes 53 seconds56:53
+Felix Garcia Lopez Júnior 56 minutes 53 seconds
+Tá bom, com essa conexão a gente pode esclarecendo várias dessas questões vão aparecer, tá? Não estou presumindo que você, Vitor, talvez tenha mais. Isso aí não é grego para ele. Parte do que se falou aí, Fernando, eu sou sociólogo também. A gente lê como grego, então vai esclarecendo no.
+F
+Fernando Gutz Baptista Leite Ye
+57 minutes 1 second57:01
+Fernando Gutz Baptista Leite Ye 57 minutes 1 second
+Sim.
+Fernando Gutz Baptista Leite Ye 57 minutes 6 seconds
+Is, yeah, exatamente.
+Felix Garcia Lopez Júnior
+57 minutes 9 seconds57:09
+Felix Garcia Lopez Júnior 57 minutes 9 seconds
+Tá bem?
+F
+Fernando Gutz Baptista Leite Ye
+57 minutes 10 seconds57:10
+Fernando Gutz Baptista Leite Ye 57 minutes 10 seconds
+And I'm I'm Icon.
+Felix Garcia Lopez Júnior
+57 minutes 11 seconds57:11
+Felix Garcia Lopez Júnior 57 minutes 11 seconds
+É, então tá. Então demos um passo importante aí a gente vai nós três agora conversando um pouco mais sempre com Bruno e Ademar estão a par da discussão e eu agradeço muito aí a disponibilidade e o apoio que vocês deram, tá?
+Felix Garcia Lopez Júnior 57 minutes 27 seconds
+Vamos em frente, vai ser um projeto muito importante, eu acho, em termos aplicados.
+F
+Fernando Gutz Baptista Leite Ye
+57 minutes 32 seconds57:32
+Fernando Gutz Baptista Leite Ye 57 minutes 32 seconds
+Valeu pessoal, obrigado por tudo aí. Um abraço. Tchau, tchau, boa tarde.
